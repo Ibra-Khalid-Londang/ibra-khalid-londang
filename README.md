@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050506,100:16181d&height=190&section=header&text=IBRA%20KHALID%20LONDANG&fontSize=34&fontColor=F7F6F2&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Web%2C%20Mobile%20%26%20Computer%20Vision&descSize=15&descColor=D2B48C&descAlignY=58&animation=fadeIn" alt="Ibra Khalid Londang Banner" />
+  <a href="https://ibrakhalid.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=3000&pause=1200&color=F7F6F2&center=true&vCenter=true&width=720&height=65&lines=IBRA+KHALID+LONDANG;SOFTWARE+DEVELOPER" alt="Ibra Khalid Londang" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://ibrakhalid.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=D2B48C&center=true&vCenter=true&width=540&lines=Building+Web%2C+Mobile+%26+Computer+Vision+Products;Next.js+%E2%80%A2+Laravel+%E2%80%A2+Flutter+%E2%80%A2+Python;Top+10+Play+IT!+PLUS+Hackathon+Deeptech+2026;Head+of+Education+%40+KOMIT+%E2%80%A2+Chelution+Software+House" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=D2B48C&center=true&vCenter=true&width=640&height=34&lines=Web+%E2%80%A2+Mobile+%E2%80%A2+Computer+Vision;Next.js+%E2%80%A2+Laravel+%E2%80%A2+Flutter+%E2%80%A2+Python;Top+10+Play+IT!+PLUS+Hackathon+Deeptech+2026" alt="Roles" />
   </a>
 </p>
 
@@ -16,21 +18,36 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0B0C0F?style=for-the-badge&logo=linkedin&logoColor=D2B48C" alt="LinkedIn" />
   </a>
   <a href="mailto:ibrakhalidlondang06@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0B0C0F?style=for-the-badge&logo=gmail&logoColor=D2B48C" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say_Hi-0B0C0F?style=for-the-badge&logo=gmail&logoColor=D2B48C" alt="Email" />
   </a>
 </p>
 
 ---
 
-### About Me
+### `whoami.ts`
 
-Informatics Engineering student (5th semester) at **Politeknik Negeri Lhokseumawe (PNL)** building full-stack web apps, cross-platform mobile apps, and real-time computer vision systems.
-
-- **Portfolio:** [ibrakhalid.dev](https://ibrakhalid.dev) (3D WebGL interactive portfolio)
-- **Software House:** Team member at **Chelution**, building digital products for local MSMEs
-- **Community:** Head of Education Division at **KOMIT** (study classes, mentoring, career prep)
-- **Publication:** Author of *"Desain Pattern ADAPTER: Pola Desain Perangkat Lunak"* (Java & SOLID)
-- **Status:** Available for Freelance
+```ts
+const ibra = {
+  role: "Software Developer",
+  campus: "Politeknik Negeri Lhokseumawe (Informatics Engineering, 5th Sem)",
+  location: "Lhokseumawe, Aceh, Indonesia",
+  focus: ["Full-Stack Web", "Mobile Apps", "Computer Vision"],
+  buildingWith: {
+    web: ["Next.js", "React", "TypeScript", "Laravel", "Tailwind CSS"],
+    mobile: ["Flutter", "Dart"],
+    aiVision: ["Python", "MediaPipe", "SVM"],
+    backend: ["Supabase", "SQLite", "Ubuntu & Windows Server"],
+  },
+  highlights: [
+    "Top 10 National Finalist — Play IT! PLUS Hackathon Deeptech 2026",
+    "Author — Desain Pattern ADAPTER: Pola Desain Perangkat Lunak",
+    "Team Member @ Chelution Software House (MSME digital products)",
+    "Head of Education @ KOMIT (mentoring & tech talks)",
+  ],
+  portfolio: "https://ibrakhalid.dev",
+  status: "Available for Freelance",
+};
+```
 
 ---
 
@@ -43,7 +60,7 @@ Informatics Engineering student (5th semester) at **Politeknik Negeri Lhokseumaw
 | **RuangKita** | `Flutter` `Dart` `Supabase` | Cross-platform username-based mobile chat app with auth & password recovery |
 | **FarmaSight** | `UI/UX` `Figma` `Prototyping` | Interactive prototype reaching **Top 10 National Finalist** at Play IT! PLUS Hackathon Deeptech 2026 |
 
-> Explore all projects, achievements, and downloadable CV at **[ibrakhalid.dev](https://ibrakhalid.dev)**.
+> Explore the interactive 3D version & full CV at **[ibrakhalid.dev](https://ibrakhalid.dev)**.
 
 ---
 
@@ -56,14 +73,3 @@ Informatics Engineering student (5th semester) at **Politeknik Negeri Lhokseumaw
 </p>
 
 ---
-
-### GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ibra-Khalid-Londang&show_icons=true&hide_border=false&bg_color=0B0C0F&title_color=D2B48C&icon_color=D2B48C&text_color=F7F6F2&border_color=1C1E24" alt="Ibra GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibra-Khalid-Londang&layout=compact&hide_border=false&bg_color=0B0C0F&title_color=D2B48C&text_color=F7F6F2&border_color=1C1E24" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16181d,100:050506&height=90&section=footer" alt="Footer Wave" />
-</p>
