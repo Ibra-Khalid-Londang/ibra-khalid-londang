@@ -28,24 +28,30 @@
 
 ```ts
 const ibra = {
-  role: "Software Developer",
-  campus: "Politeknik Negeri Lhokseumawe (Informatics Engineering, 5th Sem)",
+  name: "Ibra Khalid Londang",
+  role: ["Software Developer", "Freelancer", "Tech Competitor"],
+  education: "Informatics Engineering @ Politeknik Negeri Lhokseumawe",
   location: "Lhokseumawe, Aceh, Indonesia",
-  focus: ["Full-Stack Web", "Mobile Apps", "Computer Vision"],
-  buildingWith: {
-    web: ["Next.js", "React", "TypeScript", "Laravel", "Tailwind CSS"],
-    mobile: ["Flutter", "Dart"],
-    aiVision: ["Python", "MediaPipe", "SVM"],
-    backend: ["Supabase", "SQLite", "Ubuntu & Windows Server"],
+  focus: {
+    engineering: [
+      "Full-Stack Web (Next.js, Laravel)",
+      "Mobile Apps (Flutter)",
+      "AI & Computer Vision (Python, MediaPipe)",
+      "UI/UX Design & Prototyping (Figma)",
+    ],
+    competitions: [
+      "Hackathon",
+      "AI & Tech Essay",
+      "Business Plan / Case",
+      "UI/UX & Web Dev",
+    ],
   },
-  highlights: [
-    "Top 10 National Finalist — Play IT! PLUS Hackathon Deeptech 2026",
-    "Author — Desain Pattern ADAPTER: Pola Desain Perangkat Lunak",
-    "Team Member @ Chelution Software House (MSME digital products)",
-    "Head of Education @ KOMIT (mentoring & tech talks)",
+  organizations: [
+    "Head of Education @ KOMIT",
   ],
-  portfolio: "https://ibrakhalid.dev",
+  publication: "Desain Pattern ADAPTER: Pola Desain Perangkat Lunak",
   status: "Available for Freelance",
+  portfolio: "https://ibrakhalid.dev",
 };
 ```
 
