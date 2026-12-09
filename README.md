@@ -1,45 +1,69 @@
-# Managing your profile README
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050506,100:16181d&height=190&section=header&text=IBRA%20KHALID%20LONDANG&fontSize=34&fontColor=F7F6F2&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Web%2C%20Mobile%20%26%20Computer%20Vision&descSize=15&descColor=D2B48C&descAlignY=58&animation=fadeIn" alt="Ibra Khalid Londang Banner" />
+</p>
 
-You can add a README to your GitHub profile to tell other people about yourself.
+<p align="center">
+  <a href="https://ibrakhalid.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=D2B48C&center=true&vCenter=true&width=540&lines=Building+Web%2C+Mobile+%26+Computer+Vision+Products;Next.js+%E2%80%A2+Laravel+%E2%80%A2+Flutter+%E2%80%A2+Python;Top+10+Play+IT!+PLUS+Hackathon+Deeptech+2026;Head+of+Education+%40+KOMIT+%E2%80%A2+Chelution+Software+House" alt="Typing SVG" />
+  </a>
+</p>
 
-## Prerequisites
+<p align="center">
+  <a href="https://ibrakhalid.dev">
+    <img src="https://img.shields.io/badge/Portfolio-ibrakhalid.dev-D2B48C?style=for-the-badge&logo=vercel&logoColor=050506&labelColor=0B0C0F" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/ibra-khalid-londang">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0B0C0F?style=for-the-badge&logo=linkedin&logoColor=D2B48C" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ibrakhalidlondang06@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-0B0C0F?style=for-the-badge&logo=gmail&logoColor=D2B48C" alt="Email" />
+  </a>
+</p>
 
-GitHub will display your profile README on your profile page if all of the following are true.
+---
 
-* You've created a repository with a name that matches your GitHub username.
-* The repository is public.
-* The repository contains a file named README.md in its root.
-* The README.md file contains any content.
+### About Me
 
-> [!NOTE]
-> If you created a public repository with the same name as your username before July 2020, GitHub won't automatically show the repository's README on your profile. You can manually share the repository's README to your profile by going to the repository on GitHub and clicking **Share to profile**.
+Informatics Engineering student (5th semester) at **Politeknik Negeri Lhokseumawe (PNL)** building full-stack web apps, cross-platform mobile apps, and real-time computer vision systems.
 
-## Adding a profile README
+- **Portfolio:** [ibrakhalid.dev](https://ibrakhalid.dev) (3D WebGL interactive portfolio)
+- **Software House:** Team member at **Chelution**, building digital products for local MSMEs
+- **Community:** Head of Education Division at **KOMIT** (study classes, mentoring, career prep)
+- **Publication:** Author of *"Desain Pattern ADAPTER: Pola Desain Perangkat Lunak"* (Java & SOLID)
+- **Status:** Available for Freelance
 
-1. In the upper-right corner of any page, select <svg version="1.1" width="16" height="16" viewBox="0 0 16 16" class="octicon octicon-plus" aria-label="Create something new" role="img"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg>, then click **New repository**.
+---
 
-   ![Screenshot of a GitHub dropdown menu showing options to create new items. The menu item "New repository" is outlined in dark orange.](/assets/images/help/repository/repo-create-global-nav-update.png)
-2. Under "Repository name", type a repository name that matches your GitHub username. For example, if your username is "octocat", the repository name must be "octocat."
-3. Optionally, in the "Description" field, type a description of your repository. For example, "My personal repository."
-4. Select **Public**.
-5. Toggle **Add README** to **On**.
-6. Click **Create repository**.
-7. Above the right sidebar, click **Edit README**.
+### Featured Projects
 
-The generated README file is pre-populated with a template to give you some inspiration for your profile README.
+| Project | Stack | Highlight |
+| :--- | :--- | :--- |
+| **[LumaBooth](https://lumabooth-studio.netlify.app/)** | `Next.js` `TypeScript` `Supabase` | Web photobooth studio with camera controls, layouts, vintage frames & private cloud gallery |
+| **Gestura** | `Python` `MediaPipe` `SVM` | Real-time webcam ASL (A-Z) recognizer reaching **97.73%** test accuracy with per-user calibration |
+| **RuangKita** | `Flutter` `Dart` `Supabase` | Cross-platform username-based mobile chat app with auth & password recovery |
+| **FarmaSight** | `UI/UX` `Figma` `Prototyping` | Interactive prototype reaching **Top 10 National Finalist** at Play IT! PLUS Hackathon Deeptech 2026 |
 
-For a summary of all the available emojis and their codes, see [Emoji cheat sheet](https://www.webfx.com/tools/emoji-cheat-sheet/).
+> Explore all projects, achievements, and downloadable CV at **[ibrakhalid.dev](https://ibrakhalid.dev)**.
 
-## Removing a profile README
+---
 
-The profile README will be removed from your GitHub profile if any of the following apply:
+### Tech Stack
 
-* The README file is removed or made empty.
-* The repository is made private.
-* The repository name no longer matches your username due to a change in either or both names.
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,laravel,php,flutter,dart,py,tailwind,supabase,sqlite,figma,linux,git,arduino&perline=8&theme=dark" alt="Tech Stack" />
+  </a>
+</p>
 
-The method you choose depends upon your needs, but if you're unsure, we recommend making your repository private. For steps on how to make your repository private, see [Setting repository visibility](/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility#changing-a-repositorys-visibility).
+---
 
-## Next steps
+### GitHub Activity
 
-* For reference information, see [Profile reference](/en/account-and-profile/reference/profile-reference).
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ibra-Khalid-Londang&show_icons=true&hide_border=false&bg_color=0B0C0F&title_color=D2B48C&icon_color=D2B48C&text_color=F7F6F2&border_color=1C1E24" alt="Ibra GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibra-Khalid-Londang&layout=compact&hide_border=false&bg_color=0B0C0F&title_color=D2B48C&text_color=F7F6F2&border_color=1C1E24" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16181d,100:050506&height=90&section=footer" alt="Footer Wave" />
+</p>
