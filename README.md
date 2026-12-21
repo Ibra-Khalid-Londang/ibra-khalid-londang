@@ -90,9 +90,6 @@ const ibra = {
 
 ### GitHub Activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ibra-Khalid-Londang&theme=dark&background=0B0C0F&border=1C1E24&stroke=1C1E24&ring=D2B48C&fire=D2B48C&currStreakNum=F7F6F2&sideNums=F7F6F2&currStreakLabel=D2B48C&sideLabels=D2B48C&dates=8A8F98" alt="Ibra GitHub Streak" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Ibra-Khalid-Londang?label=Followers&style=for-the-badge&color=D2B48C&labelColor=0B0C0F" alt="Followers" />
